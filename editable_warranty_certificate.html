@@ -1,0 +1,107 @@
+<!--
+Editable Warranty Certificate
+- Open this HTML file in a browser to edit the text directly (contenteditable fields).
+- To save: right-click -> Save As... (saves HTML), or Print -> Save as PDF, or take a screenshot to get a PNG/JPG.
+- You can copy the SVG/HTML into an editor to customize fonts/colors or export to PSD in a design tool.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Warranty Certificate (Editable)</title>
+  <style>
+    @page { size: A4 }
+    body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f0f0f2; padding: 30px; }
+    .certificate { width: 210mm; height: 297mm; background: white; margin: 0 auto; box-shadow: 0 6px 18px rgba(0,0,0,0.12); padding: 36px; box-sizing: border-box; }
+    .border { border: 6px solid #0b74de; height: 100%; padding: 18px; box-sizing: border-box; position: relative; }
+    .inner { border: 2px dashed #bcd9fb; height: 100%; padding: 26px; box-sizing: border-box; }
+    .logo { display:flex; gap:16px; align-items:center; }
+    .logo .mark { width:86px; height:86px; background:linear-gradient(135deg,#0b74de,#3aa0ff); border-radius:12px; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:28px; }
+    .title { text-align:center; margin-top:14px; }
+    .title h1 { margin:0; font-size:28px; letter-spacing:1px; }
+    .subtitle { text-align:center; color:#3a3a3a; margin-top:6px; }
+    .body { margin-top:22px; font-size:15px; color:#222; line-height:1.6 }
+    .field { margin:12px 0; }
+    .field label { display:block; font-weight:700; color:#0b3a66; margin-bottom:6px; }
+    .field .value { padding:10px 12px; background:#f7fbff; border:1px solid #e1f0ff; border-radius:6px; min-height:28px; }
+    .signature-area { display:flex; justify-content:space-between; margin-top:28px; align-items:flex-end; }
+    .signature { width:45%; text-align:left; }
+    .signature .line { margin-top:36px; border-top:1px solid #444; padding-top:6px; width:80%; }
+    .stamp { width:120px; height:120px; border-radius:8px; border:3px dashed #0b74de; display:flex; align-items:center; justify-content:center; font-weight:800; color:#0b74de; }
+    .footer { position:absolute; bottom:22px; left:26px; right:26px; font-size:12px; color:#333; display:flex; justify-content:space-between; }
+    /* editable focus style */
+    [contenteditable]:focus { outline: 2px dashed #0b74de; background: #fff; }
+  </style>
+</head>
+<body>
+  <div class="certificate">
+    <div class="border">
+      <div class="inner">
+        <div class="logo">
+          <div class="mark" contenteditable="true">LOGO</div>
+          <div style="flex:1">
+            <div style="font-size:18px; font-weight:700" contenteditable="true">Company / Store Name</div>
+            <div style="font-size:13px; color:#555" contenteditable="true">Address · Phone · Email · Website</div>
+          </div>
+        </div>
+
+        <div class="title">
+          <h1 contenteditable="true">Warranty Certificate</h1>
+          <div class="subtitle" contenteditable="true">This document certifies that the product described below is under warranty according to the terms stated.</div>
+        </div>
+
+        <div class="body">
+          <div class="field">
+            <label>Product:</label>
+            <div class="value" contenteditable="true">Example: Model X100 Wireless Headphones</div>
+          </div>
+
+          <div class="field">
+            <label>Serial / IMEI / Batch No.:</label>
+            <div class="value" contenteditable="true">SN-123456789</div>
+          </div>
+
+          <div class="field">
+            <label>Purchased On:</label>
+            <div class="value" contenteditable="true">2025-10-26</div>
+          </div>
+
+          <div class="field">
+            <label>Warranty Period:</label>
+            <div class="value" contenteditable="true">12 months from the purchase date</div>
+          </div>
+
+          <div class="field">
+            <label>Warranty Terms (short):</label>
+            <div class="value" contenteditable="true">Warranty covers manufacturing defects only. Damage due to misuse, water, or unauthorized repair is excluded.</div>
+          </div>
+
+          <div class="signature-area">
+            <div class="signature">
+              <div contenteditable="true">Authorized Signatory</div>
+              <div class="line" contenteditable="true">Name & Title</div>
+            </div>
+
+            <div style="text-align:right">
+              <div style="margin-bottom:12px">Official Stamp</div>
+              <div class="stamp" contenteditable="true">STAMP</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer">
+          <div contenteditable="true">Terms & Conditions apply. Please keep this certificate and proof of purchase.</div>
+          <div contenteditable="true">Certificate ID: <span contenteditable="true">WC-000001</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick usage tips visible when opening the HTML file in browser -->
+  <script>
+    // Show a brief tip to the user in the console
+    console.log('Editable Warranty Certificate opened. Click any text to edit. Save the file or print to PDF to export.');
+  </script>
+</body>
+</html>
